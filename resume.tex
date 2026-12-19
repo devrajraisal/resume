@@ -1,0 +1,158 @@
+% Devraj Raisal - Resume
+% Jake's / sb2nov style: single column, standard headings, ATS-parsable PDF.
+% Compile with pdfLaTeX. GitHub Actions does this on every push.
+\documentclass[letterpaper,10pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1 % Ensure the generated PDF is machine readable / ATS parsable
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge \scshape Devraj Raisal} \\ \vspace{3pt}
+  \small Frontend and Full-Stack Developer \\
+  \small Khairpur, Sindh, Pakistan $|$
+  \href{mailto:raisalengr2developer@gmail.com}{raisalengr2developer@gmail.com} $|$
+  \href{https://devrajraisal.dev}{devrajraisal.dev} $|$
+  \href{https://github.com/devrajraisal}{github.com/devrajraisal} $|$
+  \href{https://www.linkedin.com/in/devraj-raisal-208b53288}{linkedin.com/in/devraj-raisal-208b53288}
+\end{center}
+
+\section{Profile}
+\small Final-year B.E. Software Engineering student at MUET SZAB Khairpur (graduating May 2027) and Frontend Developer at Orbixedge, a Karachi-based custom software company working worldwide. Builds complete web products with React, TypeScript and Node.js, including Orbixedge CRM, a live customer, order and dues manager for shops that sell on credit. A B2B sales and marketing background shapes how he builds: for the customer, not only the screenshot. Open to remote paid internships and junior roles.
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading{Frontend Developer}{Oct 2025 -- Present}{Orbixedge, Custom Software Company}{Karachi (remote)}
+  \resumeItemListStart
+    \resumeItem{Built and launched Orbixedge CRM, live at \href{https://orbixedge-crm.vercel.app}{orbixedge-crm.vercel.app} (React, TypeScript, Vite, Zustand): customers, orders, part payments and a ranked follow-up list for credit-based shops.}
+    \resumeItem{Building Khata Agent, an AI-assisted bookkeeping helper that reads daily khata entries, flags dues and drafts WhatsApp follow-up messages for owner approval. Live demo at \href{https://khata-agent-demo.vercel.app}{khata-agent-demo.vercel.app}.}
+    \resumeItem{Leads Orbixedge Instagram content (@orbixedge): a 20-reel motion series explaining real client systems in plain language.}
+  \resumeItemListEnd
+
+  \resumeSubheading{Digital Marketer (self-employed)}{Feb 2025 -- Present}{Freelance}{Remote}
+  \resumeItemListStart
+    \resumeItem{Runs Meta Ads campaigns and SEO for small-business clients.}
+  \resumeItemListEnd
+
+  \resumeSubheading{Development Intern}{Jan 2025 -- Mar 2025}{IMUN (International Model United Nations)}{Remote}
+  \resumeItemListStart
+    \resumeItem{Built frontend features and improved pages and flows for an international remote team.}
+  \resumeItemListEnd
+
+  \resumeSubheading{Sales Consultant}{Jul 2024 -- Dec 2024}{TechBytes Studio}{Karachi}
+  \resumeItemListStart
+    \resumeItem{B2B sales and lead generation for web and software services; learned how small businesses actually run, which now drives his product decisions.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\textbf{\href{https://orbixedge-crm.vercel.app}{Orbixedge CRM}} $|$ \emph{React, TypeScript, Vite, Zustand}}{Live}
+  \resumeItemListStart
+    \resumeItem{Live CRM for shops that run on credit: customers, orders, part payments, who owes what, and who to follow up first.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{\href{https://khata-agent-demo.vercel.app}{Khata Agent}} $|$ \emph{React, TypeScript, AI-assisted}}{Live demo}
+  \resumeItemListStart
+    \resumeItem{Reads daily khata entries, works out dues, flags quiet accounts and drafts the follow-up message; the shopkeeper decides.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{\href{https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri}{Synthetic Ultra-Low-Field Brain MRI Dataset Generator}} $|$ \emph{Final-Year Project, Assistant Group Leader}}{2026 -- 2027}
+  \resumeItemListStart
+    \resumeItem{Configurable synthetic low-field MRI datasets for training models without scarce real scans, with controllable conditions, degradation modelling and a U-Net evaluation design (SSIM/PSNR/MAE/NMSE). Supervisor: Engr. Naveed Ahmed Shaikh.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{JobTrail} $|$ \emph{React, Express, SQLite, JWT Auth}}{}
+  \resumeItemListStart
+    \resumeItem{Full-stack job application tracker with secure login, a stage pipeline from wishlist to offer, and response-rate statistics.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{CampaignHQ} $|$ \emph{React, Express, SQLite}}{}
+  \resumeItemListStart
+    \resumeItem{Marketing campaign analytics with a KPI engine (CTR, CPC, ROAS), CSV metric import, and insights that flag wasted spend.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{AdLens} $|$ \emph{React, TypeScript, Vite}}{}
+  \resumeItemListStart
+    \resumeItem{Private, in-browser dashboard that turns an ad campaign CSV into KPIs, insights and charts. Data never leaves the browser.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading{B.E. Software Engineering}{2023 -- May 2027}{Mehran University of Engineering and Technology (MUET), SZAB Campus Khairpur}{CGPA 3.22 / 4.00}
+  \resumeItemListStart
+    \resumeItem{Relevant coursework: Database Systems, Data Structures and Algorithms, Data Warehousing, Data Science and Analytics, Statistics and Probability, Computer Networks, Operating Systems, Information Security, Agent Based Intelligent Systems.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\small
+\textbf{Development:} React, TypeScript, JavaScript, Tailwind CSS, Node.js, Express, REST APIs, SQLite, Python, SQL, Vitest, Git, GitHub, Vercel, Figma \\
+\textbf{Data:} Relational databases, DynamoDB modelling, SQLite \\
+\textbf{Marketing and Sales:} Meta Ads, SEO, Content Strategy, B2B Sales, Lead Generation
+
+\section{Publications}
+\resumeItemListStart
+  \resumeItem{\href{https://devrajbuilds.hashnode.dev/modelling-shop-credit-data-in-dynamodb-customers-orders-and-dues-from-a-real-ledger-app}{Modelling Shop-Credit Data in DynamoDB} (Hashnode and DEV, Dec 2026).}
+  \resumeItem{I Built a Live CRM as a Final-Year Student (Hashnode and DEV, Dec 2026).}
+\resumeItemListEnd
+
+\section{Community and Recognition}
+\resumeItemListStart
+  \resumeItem{Millennium Fellow, Class of 2026 (Millennium Campus Network and UN Academic Impact): digital-literacy project serving 100+ students in rural Sindh.}
+  \resumeItem{Microsoft Student Ambassadors, Registered Member. GDG Live Pakistan and GDG Kolachi member. AWS Builder Center profile (@devrajraisal).}
+  \resumeItem{OpenSSF LFX mentorship applicant (three applications under review, decisions January 2027). Winter of Code Social contributor (WorkSphere issue assigned, first PR in progress). Preparing for Google Summer of Code 2027.}
+\resumeItemListEnd
+
+\section{Currently Studying}
+\small Cisco Introduction to Data Science (6h) $\cdot$ IBM SkillsBuild AI Fundamentals (10h) $\cdot$ Saylor MA121 Statistics (15h) $\cdot$ AWS Educate Databases and Storage $\cdot$ University of Helsinki Elements of AI $\cdot$ MongoDB Introduction path
+
+\section{Languages}
+\small Sindhi (Native) $\cdot$ Urdu (Fluent) $\cdot$ English (Professional working; degree taught in English)
+
+\end{document}
