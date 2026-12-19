@@ -1,0 +1,289 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "awards": [
+    {
+      "awarder": "Millennium Campus Network and UN Academic Impact",
+      "date": "2026",
+      "summary": "Digital-literacy project serving 100+ students in rural Sindh.",
+      "title": "Millennium Fellow, Class of 2026"
+    }
+  ],
+  "basics": {
+    "email": "raisalengr2developer@gmail.com",
+    "label": "Frontend and Full-Stack Developer",
+    "location": {
+      "city": "Khairpur",
+      "countryCode": "PK",
+      "region": "Sindh"
+    },
+    "name": "Devraj Raisal",
+    "profiles": [
+      {
+        "network": "GitHub",
+        "url": "https://github.com/devrajraisal",
+        "username": "devrajraisal"
+      },
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/devraj-raisal-208b53288",
+        "username": "devraj-raisal-208b53288"
+      },
+      {
+        "network": "Portfolio",
+        "url": "https://devrajraisal.dev",
+        "username": "devrajraisal.dev"
+      },
+      {
+        "network": "Hashnode",
+        "url": "https://devrajbuilds.hashnode.dev",
+        "username": "devrajbuilds"
+      },
+      {
+        "network": "DEV",
+        "url": "https://dev.to/devrajraisal",
+        "username": "devrajraisal"
+      }
+    ],
+    "summary": "Final-year B.E. Software Engineering student at MUET SZAB Khairpur (graduating May 2027) and Frontend Developer at Orbixedge, a Karachi-based custom software company working worldwide. Builds complete web products with React, TypeScript and Node.js, including Orbixedge CRM, a live customer, order and dues manager for shops that sell on credit. A B2B sales and marketing background shapes how he builds: for the customer, not only the screenshot. Open to remote paid internships and junior roles.",
+    "url": "https://devrajraisal.dev"
+  },
+  "certificates": [],
+  "education": [
+    {
+      "area": "Software Engineering",
+      "courses": [
+        "Database Systems",
+        "Data Structures and Algorithms",
+        "Data Warehousing",
+        "Data Science and Analytics",
+        "Statistics and Probability",
+        "Discrete Structures",
+        "Computer Networks",
+        "Operating Systems",
+        "Information Security",
+        "Agent Based Intelligent Systems",
+        "Human Computer Interaction",
+        "Mobile Application Development"
+      ],
+      "endDate": "2027-05",
+      "institution": "Mehran University of Engineering and Technology (MUET), SZAB Campus Khairpur",
+      "score": "CGPA 3.22 / 4.00 (Semesters 1-6)",
+      "startDate": "2023",
+      "studyType": "B.E."
+    }
+  ],
+  "meta": {
+    "canonical": "https://github.com/devrajraisal/resume/blob/main/resume.json",
+    "lastModified": "2026-12-19",
+    "proofPolicy": "Only verified facts are listed. Certificates in progress are labelled as studying, never as earned. No phone number or date of birth is published in this public repo.",
+    "version": "v1.0.0"
+  },
+  "projects": [
+    {
+      "description": "Live CRM for shops that run on credit: customers, orders, part payments, who owes what, and who to follow up first.",
+      "entity": "Orbixedge",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Zustand"
+      ],
+      "name": "Orbixedge CRM",
+      "roles": [
+        "Frontend Developer"
+      ],
+      "type": "application",
+      "url": "https://orbixedge-crm.vercel.app"
+    },
+    {
+      "description": "AI-assisted bookkeeping helper: reads daily khata entries, works out dues, flags quiet accounts and drafts the follow-up message; the shopkeeper decides.",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "AI-assisted"
+      ],
+      "name": "Khata Agent",
+      "roles": [
+        "Builder"
+      ],
+      "type": "application",
+      "url": "https://khata-agent-demo.vercel.app"
+    },
+    {
+      "description": "Configurable synthetic low-field MRI datasets for training models without scarce real scans, with controllable conditions, degradation modelling and a U-Net evaluation design (SSIM/PSNR/MAE/NMSE). MUET Group 10, Assistant Group Leader. Supervisor: Engr. Naveed Ahmed Shaikh.",
+      "entity": "MUET SZAB Khairpur",
+      "keywords": [
+        "Medical imaging",
+        "Synthetic data",
+        "U-Net evaluation"
+      ],
+      "name": "Synthetic Ultra-Low-Field Brain MRI Dataset Generator (Final-Year Project)",
+      "roles": [
+        "Assistant Group Leader"
+      ],
+      "type": "research",
+      "url": "https://github.com/devrajraisal/fyp-synthetic-ultralowfield-mri"
+    },
+    {
+      "description": "Full-stack job application tracker with secure login, a stage pipeline from wishlist to offer, and response-rate statistics.",
+      "keywords": [
+        "React",
+        "Express",
+        "SQLite",
+        "JWT Auth"
+      ],
+      "name": "JobTrail",
+      "type": "application"
+    },
+    {
+      "description": "Marketing campaign analytics with a KPI engine (CTR, CPC, ROAS), CSV metric import, and insights that flag wasted spend.",
+      "keywords": [
+        "React",
+        "Express",
+        "SQLite"
+      ],
+      "name": "CampaignHQ",
+      "type": "application"
+    },
+    {
+      "description": "Private, in-browser dashboard that turns an ad campaign CSV into KPIs, insights and charts. Data never leaves the browser.",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "name": "AdLens",
+      "type": "application"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Modelling Shop-Credit Data in DynamoDB: Customers, Orders and Dues from a Real Ledger App",
+      "publisher": "Hashnode and DEV",
+      "releaseDate": "2026-12-18",
+      "summary": "How the Khata Agent ledger data is modelled in DynamoDB, written honestly from a real student-built app.",
+      "url": "https://devrajbuilds.hashnode.dev/modelling-shop-credit-data-in-dynamodb-customers-orders-and-dues-from-a-real-ledger-app"
+    },
+    {
+      "name": "I Built a Live CRM as a Final-Year Student: Here Is What Shopkeepers Taught Me",
+      "publisher": "Hashnode and DEV",
+      "releaseDate": "2026-12",
+      "summary": "Building and launching Orbixedge CRM while still a final-year student.",
+      "url": "https://devrajbuilds.hashnode.dev/i-built-a-live-crm-as-a-final-year-student-here-is-what-shopkeepers-taught-me"
+    }
+  ],
+  "skills": [
+    {
+      "keywords": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "SQLite",
+        "Python",
+        "SQL",
+        "Vitest",
+        "Git",
+        "GitHub",
+        "Vercel",
+        "Figma"
+      ],
+      "name": "Development"
+    },
+    {
+      "keywords": [
+        "Relational databases",
+        "DynamoDB modelling",
+        "SQLite"
+      ],
+      "name": "Data"
+    },
+    {
+      "keywords": [
+        "Meta Ads",
+        "SEO",
+        "Content Strategy",
+        "B2B Sales",
+        "Lead Generation"
+      ],
+      "name": "Marketing and Sales"
+    }
+  ],
+  "work": [
+    {
+      "highlights": [
+        "Built and launched Orbixedge CRM, live at orbixedge-crm.vercel.app (React, TypeScript, Vite, Zustand): customers, orders, part payments and a ranked follow-up list for credit-based shops.",
+        "Building Khata Agent, an AI-assisted bookkeeping helper that reads daily khata entries, flags dues and drafts WhatsApp follow-up messages for owner approval. Live demo available.",
+        "Leads Orbixedge Instagram content (@orbixedge): a 20-reel motion series explaining real client systems in plain language."
+      ],
+      "location": "Karachi, Pakistan (remote)",
+      "name": "Orbixedge",
+      "position": "Frontend Developer",
+      "startDate": "2025-10",
+      "summary": "Custom software company building web apps, websites and e-commerce for clients worldwide.",
+      "url": "https://orbixedge.com"
+    },
+    {
+      "highlights": [
+        "Runs Meta Ads campaigns and SEO for small-business clients."
+      ],
+      "location": "Remote",
+      "name": "Freelance",
+      "position": "Digital Marketer (self-employed)",
+      "startDate": "2025-02"
+    },
+    {
+      "endDate": "2025-03",
+      "highlights": [
+        "Built frontend features and improved pages and flows for an international remote team."
+      ],
+      "location": "Remote",
+      "name": "IMUN (International Model United Nations)",
+      "position": "Development Intern",
+      "startDate": "2025-01"
+    },
+    {
+      "endDate": "2024-12",
+      "highlights": [
+        "B2B sales and lead generation for web and software services; learned how small businesses actually run, which now drives his product decisions."
+      ],
+      "location": "Karachi, Pakistan",
+      "name": "TechBytes Studio",
+      "position": "Sales Consultant",
+      "startDate": "2024-07"
+    }
+  ],
+  "x-community": [
+    "Microsoft Student Ambassadors, Registered Member",
+    "GDG Live Pakistan and GDG Kolachi member",
+    "AWS Builder Center profile (@devrajraisal)",
+    "OpenSSF LFX mentorship applicant (three applications under review, decisions January 2027)",
+    "Winter of Code Social contributor (WorkSphere issue assigned, first PR in progress)",
+    "Preparing for Google Summer of Code 2027"
+  ],
+  "x-languages": [
+    {
+      "fluency": "Native",
+      "language": "Sindhi"
+    },
+    {
+      "fluency": "Fluent",
+      "language": "Urdu"
+    },
+    {
+      "fluency": "Professional working (degree taught in English)",
+      "language": "English"
+    }
+  ],
+  "x-studying": [
+    "Cisco Introduction to Data Science (6h)",
+    "IBM SkillsBuild AI Fundamentals (10h)",
+    "Saylor Academy MA121 Introduction to Statistics (15h)",
+    "AWS Educate Databases and Storage badges",
+    "University of Helsinki Elements of AI",
+    "MongoDB University Introduction to MongoDB path"
+  ]
+}
