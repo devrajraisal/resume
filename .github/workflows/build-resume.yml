@@ -1,0 +1,93 @@
+name: Build Resume
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "resume.json"
+      - "resume.tex"
+      - "scripts/build.py"
+      - ".github/workflows/build-resume.yml"
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: resume-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build HTML, TXT and Markdown from resume.json
+        run: python3 scripts/build.py
+
+      - name: Compile ATS-safe PDF (pdfLaTeX, Jake-style single column)
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume.tex
+          args: -pdf -interaction=nonstopmode -halt-on-error
+
+      - name: Rename PDF and run ATS checks
+        run: |
+          mv resume.pdf Devraj_Raisal_Resume.pdf
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          echo "--- Page count ---"
+          pdfinfo Devraj_Raisal_Resume.pdf | grep -E "Pages|Page size"
+          PAGES=$(pdfinfo Devraj_Raisal_Resume.pdf | awk '/^Pages:/ {print $2}')
+          if [ "$PAGES" -gt 2 ]; then echo "::warning::Resume is $PAGES pages. Trim to 1-2 pages."; fi
+          echo "--- ATS plain-text extraction (first 40 lines) ---"
+          pdftotext Devraj_Raisal_Resume.pdf - | head -40
+          pdftotext Devraj_Raisal_Resume.pdf ats-extract.txt
+          grep -qi "Devraj Raisal" ats-extract.txt || (echo "ATS FAIL: name missing" && exit 1)
+          grep -qi "raisalengr2developer@gmail.com" ats-extract.txt || (echo "ATS FAIL: email missing" && exit 1)
+          grep -qi "Experience" ats-extract.txt || (echo "ATS FAIL: Experience section missing" && exit 1)
+          echo "ATS checks passed."
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: Devraj_Raisal_Resume
+          path: |
+            Devraj_Raisal_Resume.pdf
+            resume.txt
+            resume.md
+            docs/index.html
+
+      - name: Attach PDF to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            Devraj_Raisal_Resume.pdf
+            resume.txt
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy-pages:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
